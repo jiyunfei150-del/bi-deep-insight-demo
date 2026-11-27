@@ -2299,121 +2299,93 @@ window.__ANN = {
  "annotations": [
   {
    "card": "c5",
-   "type": "point",
-   "x": "11-20",
-   "label": "周峰值107万",
-   "level": "证实"
-  },
-  {
-   "card": "c5",
-   "type": "point",
-   "x": "11-22",
-   "label": "周最低85.5万",
-   "level": "证实"
-  },
-  {
-   "card": "c5",
-   "type": "hline",
+   "type": "base",
    "y": 932700.93,
-   "label": "4周日均",
-   "level": "证实"
+   "label": "4周日均 93.27万"
   },
   {
    "card": "c5",
-   "type": "vline",
+   "type": "callout",
    "x": "11-20",
-   "label": "1000元礼包",
-   "level": "证实"
+   "title": "107.27万  本周峰值",
+   "sub": "1000元钻石礼包 +12.20万，占当日增量 74%"
   },
   {
    "card": "c9",
-   "type": "point",
-   "x": "11-19",
-   "label": "周高19.86%",
-   "level": "证实"
-  },
-  {
-   "card": "c9",
-   "type": "hline",
+   "type": "base",
    "y": 0.1688,
-   "label": "4周日均",
-   "level": "证实"
+   "label": "4周日均 16.88%",
+   "at": "start"
   },
   {
    "card": "c9",
-   "type": "area",
+   "type": "band",
    "x": "11-16",
    "x2": "11-17",
-   "label": "周内低谷",
-   "level": "证实"
+   "label": "低谷 ≈13%"
+  },
+  {
+   "card": "c9",
+   "type": "callout",
+   "x": "11-19",
+   "title": "19.86%  本周最高",
+   "sub": "日均 16.03%，仍低于4周均值"
   },
   {
    "card": "c12",
-   "type": "point",
-   "x": "11-18",
-   "label": "周高21842",
-   "level": "证实"
-  },
-  {
-   "card": "c12",
-   "type": "hline",
+   "type": "base",
    "y": 21653.11,
-   "label": "4周日均",
-   "level": "证实"
+   "label": "4周日均 2.17万"
   },
   {
    "card": "c7",
-   "type": "item",
+   "type": "focus",
    "item": "自营渠道",
-   "label": "占40.4%",
-   "level": "证实"
+   "title": "占 40.4%"
   },
   {
    "card": "c8",
-   "type": "item",
-   "item": "20",
-   "label": "VIP20占19.0%",
-   "level": "证实"
-  },
-  {
-   "card": "c11",
-   "type": "item",
-   "item": "1000钻石连击礼包",
-   "label": "占19.4%",
-   "level": "证实"
+   "type": "focus",
+   "item": "15",
+   "title": "VIP15",
+   "sub": "峰日 +6.20万"
   }
  ],
  "card_notes": {
   "c1": {
-   "text": "环比降 1.1%，差目标 51.58万",
+   "text": "人数 +6.0%、单价 -6.6% 相抵",
    "level": "证实"
   },
   "c2": {
-   "text": "付费人数 +281 人，与金额降相矛盾",
+   "text": "人数涨、金额降：小额付费变多",
+   "level": "证实"
+  },
+  "c3": {
+   "text": "周去重 -2.6%，日均却 +27.3%",
    "level": "证实"
   },
   "c4": {
-   "text": "单价降 92.46 元，结构变小额",
+   "text": "单价降 92.46 元，是金额下滑的主要来源",
    "level": "推断"
   },
   "c5": {
-   "text": "11-20 峰 107.27万，礼包集中所致",
+   "text": "11-20 冲高：礼包、自营渠道、高 VIP 三路同向",
    "level": "证实"
   },
   "c7": {
-   "text": "自营渠道占 40.4%，峰日贡献一半",
+   "text": "自营渠道峰日 +8.30万，占当日增量一半",
    "level": "证实"
   },
   "c8": {
-   "text": "VIP15 峰日 +6.20万 占 38%",
+   "text": "VIP15 峰日 +6.20万，占当日增量 38%",
    "level": "证实"
   },
   "c9": {
-   "text": "回升但仍低于 4 周均值 16.88%",
+   "text": "日均 16.03%，比上周回升，仍低于 4 周均值",
    "level": "证实"
   },
   "c12": {
-   "text": "日均 2.08万，高于上周 1.99万，低于 4 周均值 2.17万",
+   "text": "日均 2.08万，比上周多，低于 4 周均值 2.17万",
    "level": "证实"
   }
  },
@@ -2434,7 +2406,8 @@ window.__ANN = {
   "seconds": 68.6,
   "kb_chars": 0,
   "panel_model": "local/glm-5.3-flash",
-  "panel_seconds": 22.3
+  "panel_seconds": 22.3,
+  "annot_by": "hand"
  },
  "panel_md": "本周充值 648.42万，环比微降 1.1%，离 700万 目标还差 51.58万——但付费人数在涨（4991 人，环比 +281 人）、客单价在降（1299.17 元，环比降 92.46 元），更像是付费结构在变（更多小额付费），不是大盘萎缩。\n\n```kpi\n[{\"title\": \"次日留存率（日均）\", \"value\": \"16.03%\", \"desc\": \"高于上周 14.51%\", \"trend\": \"\", \"points\": []}, {\"title\": \"注册用户数（日均）\", \"value\": \"1492人\", \"desc\": \"低于上周日均 1933 人\", \"trend\": \"\", \"points\": []}]\n```\n\n:::columns\n::col 11-20 充值峰从哪来\n当天 107.27万，比 11-19 多 16.54万。按道具拆，1000元钻石礼包一项 <text color=\"blue\">+12.20万</text> 占了 74%；按渠道拆，自营渠道 +8.30万 占 50%；按 VIP 拆，15 档 +6.20万 占 38%。三个维度指向同一件事：自营渠道的高 VIP 用户当天集中买了大额礼包。\n::col 活跃为何涨\n逐日活跃日均 7.80万，环比 +27.3%，11-18 起每天都在 8.0万以上。主因是 1770→1780 版本迁移：1770 去重从 5.36万 到 2.50万，1780 到 6.17万。这是推断，是否有强制更新需确认。\n:::\n\n> [!WARNING] 活跃两个口径方向相反：周去重 10.65万 环比降 2.6%，逐日日均却涨 27.3%。是同一批人来得更勤，还是版本维度有重复计数，材料定不了——读数时勿只看一个口径。\n\n```timeline\n[{\"date\": \"11-17\", \"title\": \"次日留存本周最低\", \"desc\": \"12.99%\", \"tone\": \"negative\"}, {\"date\": \"11-18\", \"title\": \"活跃破 8.0万\", \"desc\": \"版本迁移显现\", \"tone\": \"positive\"}, {\"date\": \"11-19\", \"title\": \"次日留存本周最高\", \"desc\": \"19.86%\", \"tone\": \"positive\"}, {\"date\": \"11-20\", \"title\": \"充值峰 107.27万\", \"desc\": \"1000元钻石礼包贡献 74%\", \"tone\": \"positive\"}]\n```\n\n注册下滑是本周最需要盯的隐患：11-18~19 两天注册合计减少 667 人，其中自营渠道 <text color=\"red\">-536 人</text>、占降幅 80%。注册是充值和留存的上游，这个口子不补，后面几周的付费盘子会跟着受影响。"
 };
@@ -2447,8 +2420,6 @@ window.__PANEL = {"html": "<div data-v-0e596b47=\"\" class=\"markdown-text langu
 (function () {
   const A = window.__ANN;
   const RED = '#d23c3b', AMB = '#c27c0e', GREY = '#86909c';
-  const col = (lv) => (lv === '推断' ? AMB : RED);
-  const dash = (lv) => (lv === '推断' ? 'dashed' : 'solid');
   const esc2 = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
   const css = document.createElement('style');
   css.textContent = `
@@ -2477,9 +2448,9 @@ window.__PANEL = {"html": "<div data-v-0e596b47=\"\" class=\"markdown-text langu
   .deep .dh { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--ink-3); }
   .deep .dh b { color: ${RED}; font-size: 13px; letter-spacing: .5px; }
   .deep .lg { margin-left: auto; display: flex; gap: 14px; align-items: center; }
-  .deep .lg i { display: inline-block; width: 22px; border-top: 2px solid ${RED}; vertical-align: middle; margin-right: 5px; }
-  .deep .lg i.inf { border-top: 2px dashed ${AMB}; }
-  .deep .lg i.base { border-top: 1.5px dashed ${GREY}; }
+  .deep .lg i { display: inline-block; width: 3px; height: 12px; border-radius: 2px; background: ${RED}; vertical-align: -1px; margin-right: 5px; }
+  .deep .lg i.inf { background: ${AMB}; }
+  .deep .lg i.base { width: 18px; height: 0; border-top: 1.5px dashed ${GREY}; background: none; vertical-align: middle; }
   .deep .hl { font-size: 16px; font-weight: 700; margin: 6px 0 8px; color: var(--ink); }
   .deep ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 22px; }
   .deep li { display: flex; gap: 8px; font-size: 12.5px; line-height: 1.55; color: var(--ink-2); }
@@ -2566,7 +2537,7 @@ window.__PANEL = {"html": "<div data-v-0e596b47=\"\" class=\"markdown-text langu
   }
 
   function lightCard(id) {
-    const { S, grid, $, $$, fmtCompact } = C();
+    const { S, grid, $, fmtCompact } = C();
     const el = grid.querySelector(`.card[data-id="${id}"]`);
     const c = S.board.cards.find((k) => k.id === id);
     if (!el || !c) return;
@@ -2590,62 +2561,63 @@ window.__PANEL = {"html": "<div data-v-0e596b47=\"\" class=\"markdown-text langu
     const res = S.results[id] || {};
     const ch = S.charts[id];
     if (!list.length) return;
+    // 手工设计的标注：均值线（右端带数）、气泡（粗体数 + 灰字原因）、淡色区间、排行/饼图只留讲到的那一项
+    const INK = '#1f2329', SUB = '#4e5969';
+    const bubble = { backgroundColor: '#fff', borderColor: 'rgba(210,60,59,.35)', borderWidth: 1, borderRadius: 6, padding: [5, 9],
+      shadowBlur: 12, shadowColor: 'rgba(31,35,41,.10)', shadowOffsetY: 2,
+      rich: { t: { fontSize: 12, fontWeight: 700, color: RED, lineHeight: 18 }, s: { fontSize: 10.5, color: SUB, lineHeight: 16 } } };
     if (c.view === 'trend' && ch) {
       const opt = ch.getOption();
       const xs = opt.xAxis[0].data;
       const ys = opt.series[0].data.map((d) => (d && typeof d === 'object' ? d.value : d));
       const yv = (v) => (res.is_rate && Math.abs(v) <= 1.5 ? +(v * 100).toFixed(4) : v);
       const lines = [], areas = [], points = [];
+      let top = 26;
       list.forEach((a) => {
-        if (a.type === 'vline' && xs.includes(a.x)) {
-          lines.push({ xAxis: a.x, lineStyle: { color: col(a.level), type: dash(a.level), width: 1.6 },
-            label: { formatter: a.label, position: 'insideStartTop', color: '#fff', backgroundColor: col(a.level), padding: [2, 5], borderRadius: 3, fontSize: 10.5 } });
-        } else if (a.type === 'hline' && typeof a.y === 'number') {
-          lines.push({ yAxis: yv(a.y), lineStyle: { color: GREY, type: 'dashed', width: 1.2 },
-            label: { formatter: a.label, position: 'insideStartTop', color: GREY, fontSize: 10 } });
-        } else if (a.type === 'area' && xs.includes(a.x) && xs.includes(a.x2)) {
-          areas.push([{ xAxis: a.x, itemStyle: { color: a.level === '推断' ? 'rgba(194,124,14,.10)' : 'rgba(210,60,59,.08)' },
-            label: { formatter: a.label, position: 'insideTop', color: col(a.level), fontSize: 10.5, fontWeight: 600 } }, { xAxis: a.x2 }]);
-        } else if (a.type === 'point' && xs.includes(a.x)) {
-          points.push({ coord: [a.x, ys[xs.indexOf(a.x)]], symbol: 'circle', symbolSize: 9, itemStyle: { color: '#fff', borderColor: col(a.level), borderWidth: 2.5 },
-            label: { show: true, formatter: a.label, position: xs.indexOf(a.x) === 0 ? 'right' : xs.indexOf(a.x) === xs.length - 1 ? 'left' : 'top', distance: 7, color: col(a.level), fontSize: 10.5, fontWeight: 600,
-              backgroundColor: 'rgba(255,255,255,.92)', padding: [1, 4], borderRadius: 3 } });
+        if (a.type === 'base') {
+          lines.push({ yAxis: yv(a.y), lineStyle: { color: '#a9aeb8', type: [4, 4], width: 1.2 },
+            label: { formatter: a.label, position: a.at === 'start' ? 'insideStartTop' : 'insideEndTop', color: GREY, fontSize: 10.5, backgroundColor: 'rgba(255,255,255,.85)', padding: [1, 4], borderRadius: 3 } });
+        } else if (a.type === 'band' && xs.includes(a.x) && xs.includes(a.x2)) {
+          areas.push([{ xAxis: a.x, itemStyle: { color: 'rgba(210,60,59,.06)' },
+            label: { formatter: a.label, position: 'insideTop', distance: 6, color: '#b54a49', fontSize: 10.5 } }, { xAxis: a.x2 }]);
+        } else if (a.type === 'callout' && xs.includes(a.x)) {
+          top = 58;
+          points.push({ coord: [a.x, ys[xs.indexOf(a.x)]], symbol: 'circle', symbolSize: 10,
+            itemStyle: { color: '#fff', borderColor: RED, borderWidth: 2.5, shadowBlur: 6, shadowColor: 'rgba(210,60,59,.35)' },
+            label: { show: true, position: 'top', distance: 9, formatter: `{t|${a.title}}` + (a.sub ? `\n{s|${a.sub}}` : ''), ...bubble } });
         }
       });
-      ch.setOption({ grid: { top: 26 }, series: [{
+      ch.setOption({ grid: { top }, series: [{
         markLine: { symbol: 'none', silent: true, animation: true, animationDuration: 900, data: lines },
         markArea: { silent: true, animation: true, animationDuration: 900, data: areas },
         markPoint: { silent: true, animation: true, animationDuration: 700, data: points } }] });
-    } else if (c.view === 'breakdown' && c.chart === 'table') {
-      list.forEach((a) => $$('tr', el).forEach((tr) => {
-        const td = tr.querySelector('td');
-        if (td && td.textContent.trim() === String(a.item)) {
-          tr.classList.add('deephit');
-          td.innerHTML += ` <span class="lv fade">${esc2(a.label)}</span>`;
-          requestAnimationFrame(() => requestAnimationFrame(() => { tr.classList.add('show'); tr.querySelector('.lv').classList.add('show'); }));
-        }
-      }));
     } else if (c.view === 'breakdown' && ch) {
       const opt = ch.getOption();
       const s0 = opt.series[0];
       list.forEach((a) => {
-        if (a.type !== 'item') return;
+        if (a.type !== 'focus') return;
         const name = String(a.item);
+        const hit = (n) => n === name || n === 'VIP' + name || n === 'VIP ' + name;
         if (s0.type === 'pie') {
-          const data = s0.data.map((d) => ({ ...d }));
-          const i = data.findIndex((d) => d.name === name || d.name === 'VIP' + name || d.name === 'VIP ' + name);
+          const data = s0.data.map((d) => ({ ...d, itemStyle: { ...(d.itemStyle || {}), opacity: hit(d.name) ? 1 : 0.28 } }));
+          const i = data.findIndex((d) => hit(d.name));
           if (i < 0) return;
-          data[i] = { ...data[i], selected: true, label: { show: true, position: 'center', formatter: a.label.includes(data[i].name) ? a.label.replace(data[i].name, data[i].name + '\n') : data[i].name + '\n' + a.label, color: col(a.level), fontWeight: 700, fontSize: 12, lineHeight: 17 },
-            labelLine: { show: false }, itemStyle: { ...(data[i].itemStyle || {}), borderColor: col(a.level), borderWidth: 2 } };
-          ch.setOption({ series: [{ selectedMode: 'single', selectedOffset: 9, animationDurationUpdate: 800, data }] });
+          data[i] = { ...data[i], selected: true, labelLine: { show: false },
+            label: { show: true, position: 'center', formatter: `{t|${a.title}}` + (a.sub ? `\n{s|${a.sub}}` : ''),
+              rich: { t: { fontSize: 15, fontWeight: 700, color: INK, lineHeight: 22 }, s: { fontSize: 11, color: RED, fontWeight: 600, lineHeight: 16 } } } };
+          ch.setOption({ series: [{ selectedMode: 'single', selectedOffset: 7, animationDurationUpdate: 800, data }] });
         } else {
           const cats = (opt.yAxis[0].type === 'category' ? opt.yAxis[0] : opt.xAxis[0]).data;
-          const i = cats.indexOf(name);
+          const i = cats.findIndex(hit);
           if (i < 0) return;
-          const data = s0.data.map((d) => (d && typeof d === 'object' ? { ...d } : { value: d }));
-          const v = data[i].value;
-          data[i] = { ...data[i], itemStyle: { ...(data[i].itemStyle || {}), borderColor: col(a.level), borderWidth: 2 },
-            label: { show: true, position: 'right', formatter: `${fmtCompact(v)}  ◀ ${a.label}`, color: col(a.level), fontWeight: 700, fontSize: 11 } };
+          const data = s0.data.map((d, k) => {
+            const o = d && typeof d === 'object' ? { ...d } : { value: d };
+            o.itemStyle = { ...(o.itemStyle || {}), opacity: k === i ? 1 : 0.28 };
+            if (k !== i) o.label = { ...(o.label || {}), opacity: 0.45 };
+            return o;
+          });
+          data[i] = { ...data[i], label: { show: true, position: 'right', formatter: `{v|${fmtCompact(data[i].value)}}  {t|${a.title}}`,
+            rich: { v: { fontSize: 11, fontWeight: 700, color: INK }, t: { fontSize: 10.5, fontWeight: 600, color: RED, backgroundColor: 'rgba(210,60,59,.09)', padding: [2, 5], borderRadius: 3 } } } };
           ch.setOption({ series: [{ animationDurationUpdate: 800, data }] });
         }
       });
